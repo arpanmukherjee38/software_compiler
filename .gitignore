@@ -1,0 +1,8 @@
+# Local environment variables configuration file
+.env
+
+# Python compilation caches and virtual environments
+__pycache__/
+*.pyc
+venv/
+.pytest_cache/
