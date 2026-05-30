@@ -184,15 +184,15 @@ All models enforce:
 - Nested object validation
 - Enum value checking
 
-## Coming Next
+## Stages: 
 
-- [ ] Stage 3: Schema Generation (UI, API, DB, Auth parallel generation)
-- [ ] Stage 4: Cross-layer Refinement with consistency checking
-- [ ] Stage 5: Runtime Proof + Self-Healing Repair Loop
-- [ ] Pipeline Manager: Full orchestration and state management
-- [ ] Engine: Validator, Runtime Proof, Repair system
-- [ ] Evaluation: Dataset (20 test vectors) + Metrics runner
-- [ ] Tests: Comprehensive unit and integration tests
+-  Stage 3: Schema Generation (UI, API, DB, Auth parallel generation)
+-  Stage 4: Cross-layer Refinement with consistency checking
+-  Stage 5: Runtime Proof + Self-Healing Repair Loop
+-  Pipeline Manager: Full orchestration and state management
+-  Engine: Validator, Runtime Proof, Repair system
+-  Evaluation: Dataset (20 test vectors) + Metrics runner
+-  Tests: Comprehensive unit and integration tests
 
 ## Development Notes
 
